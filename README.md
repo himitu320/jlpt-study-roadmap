@@ -1,4 +1,5 @@
 # JLPT Study Roadmap (N5–N1)
+[日本語版](README_ja.md)
 
 A practical, level-by-level roadmap for planning JLPT study. This README focuses on three things that are easy to overlook: your current level, the passing score for each level, and the minimum section score of 19 points that can decide the result even when the total looks sufficient.
 
