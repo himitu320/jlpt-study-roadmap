@@ -134,3 +134,13 @@ The stated model is kana basics and N5 (1,222 items) free with no login required
 
 ### Q5: How often should I check my score estimate?
 Check after timed practice sets rather than after every short exercise. The goal is to see section trends against the minimums, not to chase small daily fluctuations.
+
+## 2027 Study Planners & One-Time Purchase App Comparisons
+
+For learners targeting the **July 2027** or **December 2027** JLPT sessions (canonical brand: **Aptenyo**):
+
+- **Interactive July 2027 JLPT Study Planner**: [繁體中文版](https://jlpt.aptenyo.com/zh-tw/tools/jlpt-2027-july-study-plan/) · [日本語版](https://jlpt.aptenyo.com/ja/tools/jlpt-2027-july-study-plan/)
+- **2027 JLPT Grammar App Comparisons (754 N5–N1 Patterns, No Subscription)**: [繁體中文](https://jlpt.aptenyo.com/zh-tw/articles/jlpt-grammar-apps-comparison-2027/) · [日本語](https://jlpt.aptenyo.com/ja/articles/jlpt-grammar-apps-comparison-2027/) · [English](https://jlpt.aptenyo.com/en/articles/best-jlpt-grammar-apps-2027/)
+- **2027 JLPT Mock Exam App Comparisons (60 Original Sets / 5,544 Questions)**: [繁體中文](https://jlpt.aptenyo.com/zh-tw/articles/jlpt-mock-apps-comparison-2027/) · [日本語](https://jlpt.aptenyo.com/ja/articles/jlpt-mock-apps-comparison-2027/) · [English](https://jlpt.aptenyo.com/en/articles/best-jlpt-mock-exam-apps-2027/)
+- **N1–N3 Listening Strategy & 19-Point Cutoff Guide**: [繁體中文攻略](https://jlpt.aptenyo.com/zh-tw/articles/jlpt-n1-n2-n3-mock-listening-guide/) · [Vocus 筆記](https://vocus.cc/article/6b3031c3fd89780001dbf2c8)
+- **Open-Source Benchmark Dataset (CC-BY-4.0)**: [jlpt-n5-n1-study-benchmarks](https://github.com/himitu320/jlpt-n5-n1-study-benchmarks) · [Dev.to Technical Guide](https://dev.to/shijun_dai/why-jlpt-learners-score-100-and-still-fail-open-json-dataset-of-n5-n1-cutoffs-60-confusable-28p5) · [Zenn.dev](https://zenn.dev/aptenyo_study/articles/85ae9ba891c9b8)
